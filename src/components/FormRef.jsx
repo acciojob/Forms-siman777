@@ -20,8 +20,8 @@ const FormRef = (props) => {
   }
 
   return (
-    <div >
-      <form onSubmit={handleSubmit}id="form-ref-link">
+    <div id="form-ref-link">
+      <form onSubmit={handleSubmit} id="info-form">
         <label htmlFor="full_name">Full Name</label>
         <input type="text" id="full_name" ref={name} />
         <label htmlFor="email">Email</label>
@@ -29,7 +29,7 @@ const FormRef = (props) => {
         <label htmlFor="password">Password</label>
         <input type="password" id="password" ref={pass}/>
         <label htmlFor="password_confirmation">Confirm Password</label>
-        <input type="password" id="password_confirmation" />
+        <input type="password" id="password_confirmation" ref={confPass}/>
         <button type='submit'>Submit</button>
       </form>
     </div>
