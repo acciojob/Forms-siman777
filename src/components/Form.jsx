@@ -3,14 +3,17 @@ import React from 'react'
 const Form = () => {
   return (
     <div id="form-link">
-        <label forHTML="full_name">Full Name</label>
-      <input type="text" id="full_name"/>
-      <label forHTML="email">Email</label>
-      <input type='email' id="email"/>
-      <label forHTML="password">Password</label>
-      <input type="password" id="password"/>
-      <label forHTML="password_confirmation">Confirm Password</label>
-      <input type="password" id="password_confirmation"/>
+      <form id="info-form">
+        <label htmlFor="full_name">Full Name</label>
+        <input type="text" id="full_name" />
+        <label htmlFor="email">Email</label>
+        <input type='email' id="email" />
+        <label htmlFor="password">Password</label>
+        <input type="password" id="password" />
+        <label htmlFor="password_confirmation">Confirm Password</label>
+        <input type="password" id="password_confirmation" />
+        <button type='submit'>Submit</button>
+      </form>
     </div>
   )
 }
