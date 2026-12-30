@@ -19,16 +19,17 @@ const FormState = (props) => {
     props.handleState(data);
   }
   return (
-    <div>
-      <form action="#" onSubmit={handleSubmit} id="form-state-link">
-        <label forHTML="full_name">Full Name</label>
+    <div id="form-state-link">
+      <form onSubmit={handleSubmit} id="info-form">
+        <label htmlFor="full_name">Full Name</label>
         <input type="text" id="full_name"  onChange={(e)=>change("name",e)}/>
-        <label forHTML="email">Email</label>
+        <label htmlFor="email">Email</label>
         <input type='email' id="email" onChange={(e)=>change("email",e)}/>
-        <label forHTML="password">Password</label>
+        <label htmlFor="password">Password</label>
         <input type="password" id="password" onChange={(e)=>change("password",e)}/>
-        <label forHTML="password_confirmation">Confirm Password</label>
+        <label htmlFor="password_confirmation">Confirm Password</label>
         <input type="password" id="password_confirmation" onChange={(e)=>change("confPass",e)}/>
+        <button type="submit">Submit</button>
       </form>
     </div>
   )
