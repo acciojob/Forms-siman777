@@ -1,4 +1,4 @@
-import React from 'react'
+import React, { useRef } from 'react'
 import { createBrowserRouter, Outlet, RouterProvider } from 'react-router-dom'
 import Form from './Form'
 import FormRef from './FormRef'
@@ -7,19 +7,25 @@ import FormState from './FormState'
 const router=createBrowserRouter([
   {
     path:"/",
-    element:<Form/>
+    element:<Form />
   },
   {
     path:"/form-ref",
-    element:<FormRef/>
+    element:<FormRef handleRef={handleRef}/>
   },
   {
     path:"/form-state",
-    element:<FormState/>
+    element:<FormState handleState={handleState}/>
   }
 ])
 
 const App = () => {
+  function handleRef(data){
+    console.log(data);
+  }
+  function handleState(data){
+    console.log(data);
+  }
   return (
     <div>
       <RouterProvider router={router}/>
