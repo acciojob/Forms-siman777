@@ -4,7 +4,8 @@ const FormState = (props) => {
   const [data,setData]=useState({
     "name":"",
     "email":"",
-    "password":""
+    "password":"",
+    "confPass":""
   })
 
   function change(ele,e){
@@ -18,16 +19,16 @@ const FormState = (props) => {
     props.handleState(data);
   }
   return (
-    <div id="form-state-link">
-      <form action="#" onSubmit={handleSubmit}>
+    <div>
+      <form action="#" onSubmit={handleSubmit} id="form-state-link">
         <label forHTML="full_name">Full Name</label>
-        <input type="text" id="full_name" onChange={()=>change("name",e)}/>
+        <input type="text" id="full_name"  onChange={(e)=>change("name",e)}/>
         <label forHTML="email">Email</label>
-        <input type='email' id="email" onChange={()=>()=>change("email",e)}/>
+        <input type='email' id="email" onChange={(e)=>change("email",e)}/>
         <label forHTML="password">Password</label>
-        <input type="password" id="password" onChange={()=>()=>change("password",e)}/>
+        <input type="password" id="password" onChange={(e)=>change("password",e)}/>
         <label forHTML="password_confirmation">Confirm Password</label>
-        <input type="password" id="password_confirmation" />
+        <input type="password" id="password_confirmation" onChange={(e)=>change("confPass",e)}/>
       </form>
     </div>
   )
